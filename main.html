@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Explore the FAIZ JEWELLERS fine jewellery catalogue, from bridal necklaces and gold bangles to diamond rings and earrings.">
+  <title>FAIZ JEWELLERS — Fine Jewellery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="premium.css">
+  <script src="store-data.js" defer></script>
+  <script src="storefront.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.8a5.3 5.3 0 0 0-7.5 0L12 7.1l-1.3-1.3a5.3 5.3 0 0 0-7.5 7.5L12 22l8.8-8.7a5.3 5.3 0 0 0 0-7.5Z"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 48 48"><path d="m5 17 8-10h22l8 10-19 24L5 17Z M5 17h38M13 7l11 34L35 7M13 17l11-10 11 10"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5l8-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 8a8 8 0 0 0-14-2L3 9m0-5v5h5M4 16a8 8 0 0 0 14 2l3-3m0 5v-5h-5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5V7Zm0 0 9 5 9-5M12 12v10M8 4l9 5"/></symbol>
+  </svg>
+  <a class="skip" href="#home">Skip to content</a>
+  <div class="announcement"><span>FAIZ JEWELLERS</span><i></i> Fine jewellery · Concierge inquiries on WhatsApp</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="icon-button mobile-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+      <a class="brand" href="#home" aria-label="Faiz Jewellers home">
+        <svg class="brand-mark"><use href="#i-gem"/></svg>
+        <span><strong>FAIZ</strong><small>JEWELLERS</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <div class="mega-wrap">
+          <button id="shop-toggle" aria-expanded="false" aria-controls="mega-menu">Shop <svg><use href="#i-down"/></svg></button>
+          <div id="mega-menu" class="mega" hidden>
+            <div><p class="eyebrow">The catalogue</p><h3>Explore jewellery</h3><div id="mega-links" class="mega-links"></div></div>
+            <a class="mega-feature" href="#collections"><img id="mega-image" alt=""><span>View collections <svg><use href="#i-arrow"/></svg></span></a>
+          </div>
+        </div>
+        <a href="#collections">Collections</a><a href="#catalog" data-tab="new">New Arrivals</a>
+        <a href="#bestsellers">Bestsellers</a><a href="#about">About Us</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" data-open="search-dialog" aria-label="Search"><svg><use href="#i-search"/></svg></button>
+        <button class="icon-button account-button" data-open="account-dialog" aria-label="Account"><svg><use href="#i-user"/></svg></button>
+        <button class="icon-button" data-open="wish-dialog" aria-label="Wishlist"><svg><use href="#i-heart"/></svg><span id="wish-count" class="count" hidden>0</span></button>
+        <button class="icon-button" data-open="bag-dialog" aria-label="Shopping bag"><svg><use href="#i-bag"/></svg><span id="bag-count" class="count" hidden>0</span></button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#home">Home</a><a href="#catalog">Shop all</a><a href="#collections">Collections</a>
+      <a href="#catalog" data-tab="new">New Arrivals</a><a href="#bestsellers">Bestsellers</a><a href="#about">About Us</a>
+      <button data-open="account-dialog">Account</button>
+    </nav>
+  </header>
+  <main id="home">
+    <div id="home-content">
+      <section class="hero" aria-label="Signature jewellery collection">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="rule"></span> The fine jewellery edit</p>
+          <h1 id="hero-title">Jewellery with<br><em>royal presence.</em></h1>
+          <p id="hero-description">Discover gold, diamonds and heritage-inspired pieces from the FAIZ JEWELLERS catalogue.</p>
+          <div class="hero-actions"><a class="button gold" id="hero-shop" href="#catalog">Shop collection <svg><use href="#i-arrow"/></svg></a><a class="text-link light" href="#collections">Explore more <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="hero-controls"><span id="hero-index">01 / 03</span><div class="hero-progress"><i id="hero-progress"></i></div><button class="round dark" id="hero-prev" aria-label="Previous collection">‹</button><button class="round dark" id="hero-next" aria-label="Next collection">›</button></div>
+        </div>
+        <div class="hero-image"><img id="hero-photo" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" fetchpriority="high" alt="Bridal jewellery"><span class="image-caption" id="hero-caption">01 · Bridal edit</span></div>
+      </section>
+      <div class="assurances" aria-label="Jewellery services">
+        <div><svg><use href="#i-shield"/></svg><span><b>Hallmarked gold</b><small>Purity details in each listing</small></span></div>
+        <div><svg><use href="#i-gem"/></svg><span><b>Diamond details</b><small>Explore stone specifications</small></span></div>
+        <div><svg><use href="#i-refresh"/></svg><span><b>Exchange inquiries</b><small>Speak with the concierge</small></span></div>
+        <div><svg><use href="#i-box"/></svg><span><b>Delivery support</b><small>Confirm options on WhatsApp</small></span></div>
+      </div>
+      <section id="collections" class="section wrap">
+        <div class="section-heading"><div><p class="eyebrow">01 / The collections</p><h2>Shop by category</h2><p class="heading-description">Explore the collection by jewellery style.</p></div><button id="all-categories" class="text-link">View all categories <svg><use href="#i-arrow"/></svg></button></div>
+        <div id="category-grid" class="category-grid"></div>
+      </section>
+      <section id="catalog" class="section catalogue-section">
+        <div class="wrap">
+          <div class="section-heading"><div><p class="eyebrow">02 / The jewellery edit</p><h2>New arrivals &amp; more</h2><p class="heading-description">Discover pieces, compare details and save your favourites.</p></div><button id="view-all" class="text-link">View all products <svg><use href="#i-arrow"/></svg></button></div>
+          <div class="catalog-toolbar">
+            <div id="tabs" class="tabs" aria-label="Product selections"></div>
+            <div class="catalog-options"><button class="text-link" id="filter-toggle" aria-expanded="false" aria-controls="filters">Filters</button><button class="text-link" id="layout-toggle" aria-pressed="false">List view</button><label class="sort-label">Sort <select id="sort"><option value="featured">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option><option value="saving">Highest saving</option></select></label></div>
+          </div>
+          <div class="filters" id="filters" hidden>
+            <label>Material <select id="material-filter"><option value="All">All materials</option></select></label>
+            <label>Price <select id="price-filter"><option value="All">All prices</option><option value="low">Below ₹25,000</option><option value="mid">₹25,000 – ₹75,000</option><option value="high">Above ₹75,000</option></select></label>
+          </div>
+          <div id="filter-summary" class="filter-summary" hidden></div>
+          <div class="catalog-meta"><p class="catalog-note">Curated selections from the FAIZ catalogue.</p><span id="result-count" aria-live="polite"></span></div>
+          <div id="product-grid" class="product-grid"></div>
+        </div>
+      </section>
+      <section class="feature" id="feature">
+        <div class="feature-photo"><img id="feature-image" loading="lazy" alt="Featured jewellery collection"></div>
+        <div class="feature-copy"><p class="eyebrow">03 / Featured collection</p><h2>The bridal edit</h2><p>Explore the necklaces that anchor our heritage-inspired bridal selection.</p><button class="button gold" id="feature-shop">Shop bridal necklaces <svg><use href="#i-arrow"/></svg></button></div>
+      </section>
+      <section id="bestsellers" class="section wrap">
+        <div class="section-heading"><div><p class="eyebrow">04 / The edit</p><h2>Bestseller selection</h2></div><button class="text-link" id="best-view">View selection <svg><use href="#i-arrow"/></svg></button></div>
+        <p class="section-note">A curated selection from the catalogue.</p>
+        <div id="best-grid" class="product-grid"></div>
+      </section>
+      <section id="about" class="story wrap">
+        <div class="story-copy"><p class="eyebrow">05 / About FAIZ</p><h2>Crafted for<br>lasting occasions.</h2><p>FAIZ JEWELLERS brings together gold, diamond and heritage-inspired jewellery. Explore the details of each piece, from metal and stone to weight and making charges.</p><details><summary>Our approach to jewellery</summary><p>Our catalogue brings purity information and price breakdowns together so you can compare pieces before contacting the concierge.</p></details></div>
+        <img id="story-image" loading="lazy" alt="Detail of jewellery from the catalogue">
+      </section>
+      <section class="section wrap" id="journal">
+        <div class="section-heading"><div><p class="eyebrow">06 / The visual journal</p><h2>Details in gold</h2></div><a class="text-link" id="social-link" hidden target="_blank" rel="noopener noreferrer">Follow us <svg><use href="#i-arrow"/></svg></a></div>
+        <div class="journal-grid" id="journal-grid"></div>
+      </section>
+      <section class="review-section wrap" id="reviews">
+        <div><p class="eyebrow">Client voices</p><h2>Notes from clients</h2><button class="text-link" data-open="review-dialog">Share a review <svg><use href="#i-arrow"/></svg></button></div>
+        <div id="review-list" class="review-list"></div>
+      </section>
+    </div>
+    <section id="detail-page" class="wrap detail-page" hidden></section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div><a class="brand footer-brand" href="#home"><svg class="brand-mark"><use href="#i-gem"/></svg><span><strong>FAIZ</strong><small>JEWELLERS</small></span></a><p>Fine jewellery for everyday and occasion wear.</p></div>
+      <div><h3>Explore</h3><a href="#catalog">Shop all</a><a href="#collections">Collections</a><a href="#bestsellers">Bestsellers</a><a href="#about">About us</a></div>
+      <div><h3>Concierge</h3><a id="footer-wa" target="_blank" rel="noopener noreferrer">WhatsApp inquiries</a><a href="#reviews">Client feedback</a><p>Jaipur &amp; South Delhi</p><p>10:30 AM – 8:30 PM IST</p></div>
+      <div><h3>Stay in touch</h3><p>Request collection updates from the concierge.</p><a class="footer-request" id="updates-link" target="_blank" rel="noopener noreferrer">Request updates <svg><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="wrap footer-bottom">© FAIZ JEWELLERS <span>Fine jewellery catalogue</span></div>
+  </footer>
+  <dialog id="search-dialog" class="panel"><div class="panel-head"><h2>Search jewellery</h2><button class="icon-button close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><input id="search-input" type="search" placeholder="Search name, category or SKU" aria-label="Search catalogue"><div id="search-results" class="panel-list"></div></dialog>
+  <dialog id="wish-dialog" class="panel"><div class="panel-head"><h2>Wishlist</h2><button class="icon-button close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><div id="wish-list" class="panel-list"></div></dialog>
+  <dialog id="bag-dialog" class="drawer"><div class="panel-head"><h2>Shopping bag</h2><button class="icon-button close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><div id="bag-list" class="panel-list"></div><div id="bag-total"></div></dialog>
+  <dialog id="account-dialog" class="panel"><div class="panel-head"><h2>Your space</h2><button class="icon-button close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><p>Your saved pieces and recently viewed items are stored on this device.</p><button class="button dark-button" id="account-wish">Open wishlist <svg><use href="#i-arrow"/></svg></button><div id="recent-list" class="panel-list"></div></dialog>
+  <dialog id="review-dialog" class="panel"><div class="panel-head"><h2>Share a review</h2><button class="icon-button close" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><form id="review-form"><label>Name<input name="name" required maxlength="70"></label><label>City<input name="city" required maxlength="70"></label><label>Rating<select name="rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label><label>Piece<input name="item" required maxlength="100"></label><label>Review<textarea name="text" required maxlength="500" rows="3"></textarea></label><p>Reviews are saved on this device.</p><button class="button dark-button" type="submit">Save review</button></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
