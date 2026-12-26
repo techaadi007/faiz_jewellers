@@ -2,6 +2,8 @@
 
 Open `main.html` directly, or run the local preview server with `node serve.cjs` and visit http://127.0.0.1:3000. No packages are required.
 
+For a production static build, run `node build.cjs`. Vercel uses `vercel.json` to build and serve `dist/`, including the root `index.html`.
+
 ## Files
 
 - `main.html` contains the storefront and dialogs.
